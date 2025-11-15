@@ -1,0 +1,22 @@
+{
+  "_comment": "📢 Join our Telegram: https://t.me/AI3aEball for AI updates!",
+  "_note": "Works without proxy! Set 'enabled': false if you don't have proxy API",
+  "referral_code": "YOUR_REFERRAL_CODE",
+  "password": "!123QWEasd",
+  "proxy_api": {
+    "enabled": false,
+    "url": "http://your-proxy-api.com/get-proxy"
+  },
+  "emails": [
+    "user1@yourdomain.com",
+    "user2@yourdomain.com",
+    "user3@yourdomain.com"
+  ],
+  "names": [
+    "John Smith",
+    "Jane Doe",
+    "Michael Johnson",
+    "Sarah Williams",
+    "David Brown"
+  ]
+}
